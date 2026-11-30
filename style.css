@@ -1,0 +1,115 @@
+body
+{
+margin:0;
+background:#523915;
+}
+
+
+.NavigationBar 
+{
+    display:flex;
+    border:5px solid #523915;
+    background:#66471a;
+    padding:20px;      
+}
+
+
+.HeaderBox
+{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    }
+
+
+.BreadLogo
+{
+    width:100%;
+    height:50px;
+    vertical-align:middle;
+}
+
+
+.SiteName
+{
+    font-family:Calibri, sans-serif;
+    font-size:40px;
+    font-weight:bold;
+}
+
+
+.hero
+{
+    width:100%;
+}
+
+
+.IndexLinks 
+{
+    margin-left:auto;
+}
+
+
+.IndexLinks a
+{
+    color:black;
+    text-decoration:none;
+    font-family:Calibri, sans-serif;
+    font-size:40px;
+    font-weight:bold;
+    margin:15px;
+}
+
+
+main
+{
+    background:#a88647;
+    padding:30px;
+    padding-bottom: 200px;
+    margin: 5px;
+    margin-top:2px;
+}
+
+
+.Intro
+{
+    background:#66471a;
+    font-family:Calibri, sans-serif;
+    font-size:30px;
+    font-weight:bold;
+    text-align:center;
+    padding:20px;
+    padding-bottom:30px;
+}
+
+.Intro h1
+{
+    font-family:Brush Script MT, sans-serif;
+    text-decoration:underline;
+    margin-bottom:5px;
+}
+
+.FeaturedBakes
+{
+    background:#66471a;
+    font-family:Calibri, sans-serif;
+    font-size:30px;
+    font-weight:bold;
+    padding:20px;
+    padding-bottom:150px;
+    margin-top:30px; 
+}
+
+.FeaturedBakes h2
+{
+    text-align:center;
+    margin-bottom:5px;
+    font-family:Times New Roman, sans-serif;
+}
+
+.StrawBerrySponge
+{
+    width:25%;
+    border:5px solid #a88647;
+    float:right;
+}
