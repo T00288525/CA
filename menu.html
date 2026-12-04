@@ -6,38 +6,229 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="style.css">
   </head>
-<body>    
+<body>
 
-<header>
-    <nav class="NavigationBar">
-        <div class="HeaderBox">
+
+
+<!-- this the header at the top of each page, holding the logo, title and links -->
+<header class="navigationbar">
+        <div class="headerbox">
             <picture>
-                <source srcset="images/BreadLogo.webp" type="image/webp">
-                <img src="BreadLogo.png" alt="The logo, a cartoon bread roll." class="BreadLogo">
+                <source srcset="images/breadlogo.webp" type="image/webp">
+                <img src="breadlogo.png" alt="The logo, a cartoon bread roll." class="navbreadlogo">
             </picture>
-        
-                <span class="SiteName">YeOldeBaker.ie</span>
-                
-        </div>
-            <div class="IndexLinks">
+            <span class="sitename">YeOldeBaker.ie</span>
+                <span class="navlinks">
                 <a href="index.html">Home</a>  
-                <a href="menu.html">Menu</a> 
+                <a href="menu.html"class="currentpage">Menu</a> 
                 <a href="order.html">Order</a> 
-                <a href="about.html">About</a> 
                 <a href="contact.html">Contact</a> 
-            </div>
-    </nav>
+                </span>
+        </div>    
 </header>
 
 
 
 
-  
-  
-  
-  
-  
-  
-  
 
+
+
+
+
+
+
+<main class="themenu">
+        
+    <h1>Menu</h1>
+        <div class="leftcolumn">
+            <table class="breadstable">
+            
+                <tr>
+                <th class="breadtitle">Breads</th>             
+                </tr>
+                
+              
+                
+                <tr>
+                <td class="menuitem">Sourdough</td><td class="price">$5.00</td>
+                </tr>
+                
+                <tr>
+                <td class="menuitem">Croissant</td><td class="price">$3.00</td>
+                </tr>
+                
+                <tr>
+                <td class="menuitem">Brown soda bread</td><td class="price">$4.00</td>
+                </tr>
+                
+                <tr>
+                <td class="menuitem">Spelt loaf</td><td class="price">$5.00</td>
+                </tr>
+                
+                <tr>
+                <td class="menuitem">Baguette</td><td class="price">$2.00</td>
+                </tr>
+                
+                <tr>
+                <td class="menuitem">Cornbread</td><td class="price">$3.25</td>
+                </tr>
+            </table>
+
+            
+            <table class="cakesstable">
+            
+                <tr>
+                <th class="cakestitle">Cakes</th>
+                </tr>
+                
+                
+                
+                <tr>
+                <td class="menuitem">Chocolate Fudge Cake</td><td class="price">$12.50</td>
+                </tr>
+                
+                <tr>
+                <td class="menuitem">Sponge Cake</td><td class="price">$8.50</td>
+                </tr>
+                
+                <tr>
+                <td class="menuitem">Red Velvet Cake</td><td class="price">$18.00</td>
+                </tr>
+                
+                <tr>
+                <td class="menuitem">Opera Cake</td><td class="price">$11.50</td>
+                </tr>
+                
+                <tr>
+                <td class="menuitem">Mint Cheesecake</td><td class="price">$20.50</td>
+                </tr>
+            </table>
+        </div>
+ 
+ 
+
+
+
+
+        
+        <div class="rightcolumn">
+            <table class="pastriestable">
+            
+                <tr>
+                <th class="pastriestitle">Pastries</th>
+                </tr>
+                
+                
+                
+                <tr>
+                <td class="menuitem">Croissant</td><td class="price">$3.00</td>
+                </tr>
+                
+                <tr>
+                <td class="menuitem">Apple Danish</td><td class="price">$3.50</td>
+                </tr>
+                
+                <tr>
+                <td class="menuitem">Cinnamon Swirl</td><td class="price">$3.50</td>
+                </tr>
+                
+                <tr>
+                <td class="menuitem">Pain Au Chocolat</td><td class="price">$3.50</td>
+                </tr>
+            </table>
+  
+  
+            
+            <table class="drinkstable">
+            
+                <tr>
+                <th class="drinkstitle">Drinks</th>
+                </tr>
+                
+                
+                
+                <tr>
+                <td class="menuitem">Water</td><td class="price">$0.50</td>
+                </tr>
+                
+                <tr>
+                <td class="menuitem">Milk</td><td class="price">$1.00</td>
+                </tr>
+                
+                <tr>
+                <td class="menuitem">Tea</td><td class="price">$2.50</td>
+                </tr>
+                
+                <tr>
+                <td class="menuitem">Coffee</td><td class="price">$2.75</td>
+                </tr>
+                
+                <tr>
+                <td class="menuitem">Soft Drinks</td><td class="price">$1.50</td>
+                </tr>
+                
+                <tr>
+                <td class="menuitem">Smoothies</td><td class="price">$4.50</td>
+                </tr>
+                
+                <tr>
+                <td class="menuitem">Milkshakes</td><td class="price">$3.50</td>
+                </tr>
+            </table>
+        </div>
+        
+
+        
+</main> 
+     
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Footer -->
+
+<footer class="footerbar">
+    <div class="footerbox">
+        <span class="footlinks">
+            
+            <span class="footerhome">
+            <a href="index.html">Home</a>
+            </span>
+            
+            <span class="footerbacktotop">
+            <a href="#top"><i>Back To Top</i></a>
+            </span>
+            
+            <span class="footercontact">
+            <a href="contact.html">Contact</a>
+            </span>
+            
+        </span>
+    </div>
+</footer>
+
+</body>
 </html>

@@ -1,42 +1,77 @@
-body
+body /* The background of all pages */
 {
-margin:0;
-background:#523915;
-}
-
-
-.NavigationBar 
-{
-    display:flex;
-    border:5px solid #523915;
+    margin:0;
     background:#66471a;
-    padding:20px;      
 }
 
 
-.HeaderBox
-{
-    display:flex;
-    align-items:center;
-    gap:15px;
-    }
 
 
-.BreadLogo
+
+/*--------------------all styles here are for the header--------------------*/
+
+.navigationbar /* the background of the header section */
 {
-    width:100%;
-    height:50px;
+    border:10px solid #66471a;
+    background:#a88647;
+    padding:10px;   
+}
+
+.headerbox /* for all the text inside the header section */
+{
+    font-family:Calibri, sans-serif;
+    font-size:50px;
+    font-weight:bold;
+    margin:10px;
+}
+
+
+
+
+
+.navbreadlogo /* the cartoon bread logo */
+{   
+    height:55px;
     vertical-align:middle;
 }
 
 
-.SiteName
+
+
+
+.navlinks /* to move the links */
 {
-    font-family:Calibri, sans-serif;
-    font-size:40px;
-    font-weight:bold;
+    float:right; 
 }
 
+.navlinks a /* to decorate the links */
+{
+    color:black; 
+    font-size:40px;
+    margin:20px;
+}
+
+.navlinks a:hover
+{
+    color:white;
+}
+
+.navlinks .currentpage
+{
+    color:white;
+}
+
+
+
+
+
+
+
+
+/*---------------------------------------------------------------------------------------------
+                                    INDEX
+---------------------------------------------------------------------------------------------*/
+/*--------------------this is for the large hero image under the header--------------------*/
 
 .hero
 {
@@ -44,36 +79,34 @@ background:#523915;
 }
 
 
-.IndexLinks 
+
+
+
+
+
+
+/*--------------------this is for the background for everything under the hero--------------------*/
+
+.indexmain
 {
-    margin-left:auto;
-}
-
-
-.IndexLinks a
-{
-    color:black;
-    text-decoration:none;
-    font-family:Calibri, sans-serif;
-    font-size:40px;
-    font-weight:bold;
-    margin:15px;
-}
-
-
-main
-{
-    background:#a88647;
+    background:#66471a;
     padding:30px;
-    padding-bottom: 200px;
     margin: 5px;
     margin-top:2px;
 }
 
 
-.Intro
+
+
+
+
+
+
+/*--------------------this is for the welcome paragraph directly under the hero--------------------*/
+
+.indexintro
 {
-    background:#66471a;
+    background:#a88647;
     font-family:Calibri, sans-serif;
     font-size:30px;
     font-weight:bold;
@@ -82,34 +115,513 @@ main
     padding-bottom:30px;
 }
 
-.Intro h1
+.indexintro h1 /* the title of the welcome paragraph */
 {
     font-family:Brush Script MT, sans-serif;
     text-decoration:underline;
-    margin-bottom:5px;
+    margin:5px;
+    padding-top:5px;
 }
 
-.FeaturedBakes
+
+
+
+
+
+
+
+/*--------------------all styles here are for the featured bakes section--------------------*/
+
+.featuredbakes /* the featured bakes section */
 {
-    background:#66471a;
+    background:#a88647;
     font-family:Calibri, sans-serif;
-    font-size:30px;
+    font-size:50px;
     font-weight:bold;
-    padding:20px;
-    padding-bottom:150px;
-    margin-top:30px; 
+    padding-bottom:65px;
+    margin-left:150px;
+    margin-right:150px;
 }
 
-.FeaturedBakes h2
+.featuredbakes h2 /* the title of the featured bakes section */
 {
     text-align:center;
-    margin-bottom:5px;
     font-family:Times New Roman, sans-serif;
+    padding-top:50px;
 }
 
-.StrawBerrySponge
+hr /* for the black line under the title of this section */
 {
-    width:25%;
-    border:5px solid #a88647;
+    width:60%;
+    border:none;
+    background-color:black;
+    height:5px;
+    color:black;
+}
+
+
+
+
+
+.descriptionstrawberry /* the pricing and title of the strawberry cake */
+{
+    text-align:center;
+    margin-top:110px;
+}
+
+.strawberrysponge /* the strawberry sponge cake image */
+{
+    width:700px;
+    height:300px;
+    border:15px solid #66471a;
+    float:right;
+    margin-right:20px;
+}
+
+
+
+
+
+.descriptionchocswirl /* the pricing and title of the chococolate swirl bread */
+{
+    text-align:center;
+    margin-top:110px;
+}
+
+.chocswirlbread /* the chococolate swirl bread image */
+{
+    width:700px;
+    height:300px;
+    border:15px solid #66471a;
+    float:left;
+    margin-left:20px;
+    margin-top:85px;
+}
+
+
+
+
+
+.descriptionlemonbars /* the pricing and title of the lemon bars */
+{
+    text-align:center;
+    padding-top:140px;
+}
+
+.lemonbars /* the lemon bars image */
+{
+    width:700px;
+    height:300px;
+    border:15px solid #66471a;
+    float:right;
+    margin-right:20px;
+    margin-top:100px;
+}
+
+
+
+
+
+
+
+
+/*--------------------this is for opening times--------------------*/
+
+.openingtimes
+{
+    background:#a88647;
+    border:35px solid #66471a;
+    padding-bottom:100px; 
+    margin-left:375px;
+    margin-right:375px;
+    padding-left:60px;  
+    padding-right:60px;
+}
+
+.openingtimes h2
+{
+    font-family:Calibri, sans-serif;
+    font-size:50px;
+    font-weight:bold;
+    text-align:center;
+    padding-top:10px;
+    padding-bottom:10px;
+}
+
+
+
+
+
+.openingtimestable
+{
+    background:#66471a;
+    border:15px solid #66471a;
+    margin-left:auto;
+    margin-right:auto;
+    padding:20px;
+}
+
+.openingtable
+{
+    font-size:20px;
+    text-align:center;
+}
+
+.daysontable
+{
+    font-size:60px;
+    padding:10px 10px;
+}
+
+.timeontable
+{
+    font-size:50px;
+    padding:10px 10px 0px 20px;
+}
+
+
+
+
+
+
+
+
+/*--------------------this is for the footer--------------------*/
+
+.footerbar /* the background of the header section */
+{
+    border:10px solid #66471a;
+    background:#a88647;
+    padding:50px 20px 50px 20px;
+    margin-top:200px; 
+}
+
+.footerbox /* To universally decorate all the text in the footer */
+{
+    font-family:Calibri, sans-serif;
+    font-weight:bold;
+    text-align:center;
+}
+
+
+
+
+
+
+
+
+.footerhome /* To move the home link text */
+{
+    float:left;
+    padding-left:120px;
+    padding-top:20px;
+}
+
+.footerhome a /* To decorate the home link text */
+{
+    color:black;
+    font-size:80px;
+}
+
+
+
+
+
+.footerbacktotop /* To move the Back To Top button text */
+{
+    padding-top:20px;
+}
+
+.footerbacktotop a /* To decorate the Back To Top button text */
+{
+    color:black;
+    text-decoration:none;
+    font-size:120px;
+}
+
+
+
+
+
+.footercontact /* To move the contact link text */
+{
+    float:right;
+    padding-right:120px;
+    padding-top:20px;
+}
+
+.footercontact a /* To decorate the contact link text */
+{
+    color:black;
+    font-size:80px;
+}
+
+
+
+
+
+
+
+
+/*---------------------------------------------------------------------------------------------
+                                    MENU
+---------------------------------------------------------------------------------------------*/  
+
+.themenu /* The menu box*/
+{
+    background:#a88647;
+    border:35px solid #66471a;
+     
+    margin-top:100px;
+    margin-left:300px;
+    margin-right:300px;
+    
+    padding-top:20px;
+    padding-bottom:1130px;
+    padding-left:60px;  
+    padding-right:60px;
+}
+
+.themenu h1 /* Menu title */
+{
+    font-family:Brush Script MT, sans-serif;
+    font-size:100px;
+    
+    text-align:center;
+    text-decoration:underline;
+    
+    margin:5px;
+    
+    padding-top:20px;
+    
+}
+
+
+
+
+
+
+.leftcolumn
+{
+    float:left;
+}
+
+.rightcolumn
+{
     float:right;
 }
+
+
+
+
+
+
+
+
+.breadstable
+{
+    border:5px solid #66471a;    
+    background:black;
+    
+    padding-top:20px;
+    padding-bottom:30px;
+    padding-left:80px;
+    padding-right:80px;
+    
+    margin-top:50px;
+    
+    font-family:Calibri, sans-serif;
+    font-weight:bold;
+}
+
+.breadtitle
+{
+    font-size:60px;
+    color:white;
+    text-decoration:underline;
+    padding-left:90px;
+    padding-bottom:20px;
+}
+
+
+
+
+
+
+
+
+
+
+.pastriestable
+{
+    border:5px solid #66471a;    
+    background:black;
+    
+    padding-top:20px;
+    padding-bottom:30px;
+    padding-left:80px;
+    padding-right:80px;
+    
+    margin-top:50px;
+    
+    font-family:Calibri, sans-serif;
+    font-weight:bold;
+}
+
+.pastriestitle
+{
+    font-size:60px;
+    color:white;
+    text-decoration:underline;
+    padding-left:90px;
+    padding-bottom:20px;
+}
+
+
+
+
+
+
+
+
+
+
+.cakesstable
+{
+    border:5px solid #66471a;    
+    background:black;
+    
+    padding-top:20px;
+    padding-bottom:30px;
+    padding-left:80px;
+    padding-right:90px;
+    
+    margin-top:50px;
+    
+    font-family:Calibri, sans-serif;
+    font-weight:bold;
+}
+
+.cakestitle
+{
+    font-size:60px;
+    color:white;
+    text-decoration:underline;
+    padding-left:90px;
+    padding-bottom:20px;
+}
+
+
+
+
+
+
+
+
+
+
+.menuitem
+{
+    color:white;
+    font-size:20px;
+    text-decoration:underline #a88647;
+    text-decoration-style:dotted;
+    padding-top:25px;
+}
+
+.price 
+{
+    padding-left:15px;
+    color:white;
+    font-size:30px;
+    text-decoration:underline #a88647;
+    text-decoration-style:dotted;
+    padding-top:20px;
+}
+
+
+
+
+
+
+
+
+
+
+.drinkstable
+{
+    border:5px solid #66471a;    
+    background:black;
+    
+    padding-top:20px;
+    padding-bottom:30px;
+    padding-left:80px;
+    padding-right:115px;
+    
+    margin-top:50px;
+    
+    font-family:Calibri, sans-serif;
+    font-weight:bold;
+}
+
+.drinkstitle
+{
+    font-size:60px;
+    color:white;
+    text-decoration:underline;
+    padding-left:90px;
+    padding-bottom:20px;
+}
+
+
+
+
+
+
+
+/*---------------------------------------------------------------------------------------------
+                                    Order
+---------------------------------------------------------------------------------------------*/ 
+
+
+
+
+
+
+
+
+
+
+
+/*---------------------------------------------------------------------------------------------
+                                    CONTACT
+---------------------------------------------------------------------------------------------*/ 
+
+.contactme
+{
+    background:#a88647;
+    border:35px solid #66471a;
+    padding-bottom:100px; 
+    margin-top:50px;
+    margin-left:450px;
+    margin-right:450px;
+    padding-left:30px;  
+    padding-right:30px;
+    text-align:center;
+    font-weight:bold;
+    font-size:30px;
+}
+
+.contactme h2
+{
+    font-family:Calibri, sans-serif;
+    font-size:50px;
+    font-weight:bold;
+    text-align:center;
+    padding-top:10px;
+    padding-bottom:10px;
+}
+
+
+
+

@@ -8,34 +8,39 @@
   </head>
 <body>
 
-<header>
-    <nav class="NavigationBar">
-        <div class="HeaderBox">
+
+
+<!-- this the header at the top of each page, holding the logo, title and links -->
+<header class="navigationbar">
+        <div class="headerbox">
             <picture>
-                <source srcset="images/BreadLogo.webp" type="image/webp">
-                <img src="BreadLogo.png" alt="The logo, a cartoon bread roll." class="BreadLogo">
+                <source srcset="images/breadlogo.webp" type="image/webp">
+                <img src="breadlogo.png" alt="The logo, a cartoon bread roll." class="navbreadlogo">
             </picture>
-        
-                <span class="SiteName">YeOldeBaker.ie</span>
-                
-        </div>
-            <div class="IndexLinks">
-                <a href="index.html">Home</a>  
+            <span class="sitename">YeOldeBaker.ie</span>
+                <span class="navlinks">
+                <a href="index.html" class="currentpage">Home</a>  
                 <a href="menu.html">Menu</a> 
                 <a href="order.html">Order</a> 
-                <a href="about.html">About</a> 
                 <a href="contact.html">Contact</a> 
-            </div>
-    </nav>
+                </span>
+        </div>    
 </header>
-  
+
+
+
+<!-- this is the hero, the first image people will see upon visiting the site -->
 <picture>
-    <source srcset="images/HeroImage.webp" type="image/webp">
-    <img class="hero" src="HeroImage.jpg" alt="Hero Banner, showing an assortment of bread.">
+    <source srcset="images/heroimage.webp" type="image/webp">
+    <img class="hero" src="heroimage.jpg" alt="Hero Banner, showing an assortment of bread.">
 </picture>
-  
-<main> 
-    <div class="Intro">
+
+
+
+<!-- this is the two light-brown boxes below the hero, containing a welcome image and featured bakes for the week -->
+<!-- Welcome message -->
+<main class="indexmain"> 
+    <div class="indexintro">
         <h1>Welcome to YeOldeBaker.ie!</h1>
         <br>We're a small family-run bakery stationed in Tralee 
             that specialises in all kinds of freshly baked goods! 
@@ -44,17 +49,116 @@
             Browse our menu to see what we're making today, 
             or get in touch and place an order. Enjoy!
     </div>
-    <div class="FeaturedBakes">
-        <h2>This weeks featured bakes:</h2>
-        <br>Strawberry Sponge Cake
+<!-- Featured bakes -->   
+    <div class="featuredbakes">
+        <h2><i>This week's featured bakes:<hr></i></h2>
+            <picture>
+                <source srcset="images/strawberryspongecake.webp" type="image/webp">
+                <img class="strawberrysponge" src="strawberryspongecake.jpg" alt="Strawberry sponge cake.">  
+            </picture>
+        <div class="descriptionstrawberry">
+            <i>Strawberry Sponge Cake</i>
+            <br>
+            <br><i>Whole - $24.99</i>
+            <br><i>Slice - $4.50</i>
+        </div>
         
-        <picture>
-    <source srcset="images/StrawberrySpongeCake.webp" type="image/webp">
-    <img class="StrawBerrySponge" src="StrawberrySpongeCake.jpg" alt="Strawberry sponge cake.">
-    
-</picture>
+            <picture>
+                <source srcset="images/chocswirlbread.webp" type="image/webp">
+                <img class="chocswirlbread" src="chocswirlbread.jpg" alt="Chocolate Swirl Bread.">  
+            </picture>
+        <div class="descriptionchocswirl">
+            <i>Chocolate Swirl Bread</i>
+            <br>
+            <br><i>Whole - $11.99</i>
+            <br><i>Slice - $1.50</i>
+        </div>
+        
+            <picture>
+                <source srcset="images/lemonbars.webp" type="image/webp">
+                <img class="lemonbars" src="lemonbars.jpg" alt="Lemon Bars.">  
+            </picture>
+        <div class="descriptionlemonbars">
+            <i>Lemon Bars</i>
+            <br>
+            <br><i>Whole - $19.99</i>
+            <br><i>Slice - $2.25</i>
+        </div>
     </div>
 </main>
+
+<!-- Opening times -->  
+    <div class="openingtimes">
+        <h2><i>Opening Times:<hr></i></h2>
+            <table class="openingtimestable">
+                <tbody>
+                    <tr class="openingtable">
+                        <th class="daysontable">
+                            Monday</th>
+                        <td class="timeontable">
+                            - 9:00AM - 3:30PM</td>
+                    </tr>
+                    <tr class="openingtable">
+                        <th class="daysontable">
+                            Tuesday</th>
+                        <td class="timeontable">
+                            - 7:00AM - 3:30PM</td>
+                    </tr>
+                    <tr class="openingtable">
+                        <th class="daysontable">
+                            Wednesday</th>
+                        <td class="timeontable">
+                            - 7:00AM - 3:30PM</td>
+                    </tr>
+                    <tr class="openingtable">
+                        <th class="daysontable">
+                            Thursday</th>
+                        <td class="timeontable">
+                            - 7:00AM - 3:30PM</td>
+                    </tr>
+                    <tr class="openingtable">
+                        <th class="daysontable">
+                            Friday</th>
+                        <td class="timeontable">
+                            - 7:00AM - 3:30PM</td>
+                    </tr>
+                    <tr class="openingtable">
+                        <th class="daysontable">
+                            Saturday</th>
+                        <td class="timeontable">
+                            - 9:00AM - 1:00PM</td>
+                    </tr>
+                    <tr class="openingtable">
+                        <th class="daysontable">
+                            Sunday</th>
+                        <td class="timeontable">
+                            Closed</td>
+                    </tr>
+                </tbody>
+            </table>
+    </div>
+
+<!-- Footer -->
+
+<footer class="footerbar">
+    <div class="footerbox">
+        <span class="footlinks">
+            
+            <span class="footerhome">
+            <a href="index.html">Home</a>
+            </span>
+            
+            <span class="footerbacktotop">
+            <a href="#top"><i>Back To Top</i></a>
+            </span>
+            
+            <span class="footercontact">
+            <a href="contact.html">Contact</a>
+            </span>
+            
+        </span>
+    </div>
+</footer>
   
   </body>
 </html>
